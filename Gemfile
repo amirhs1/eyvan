@@ -29,6 +29,13 @@ gem "jekyll", "~> 4.4"
 gem "webrick", "~> 1.8"
 
 # ------------------------------------------------------------
+# Required by Liquid with modern Ruby versions
+# ------------------------------------------------------------
+# Ruby 3.4+ no longer ships BigDecimal as a default gem.
+# Liquid 4, which Jekyll uses, loads it without declaring it.
+gem "bigdecimal"
+
+# ------------------------------------------------------------
 # SCSS / Sass pipeline
 # ------------------------------------------------------------
 # Jekyll uses these to compile SCSS from:

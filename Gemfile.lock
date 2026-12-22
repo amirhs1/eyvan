@@ -101,6 +101,7 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
+  bigdecimal
   bundler-audit (~> 0.9)
   jekyll (~> 4.4)
   jekyll-feed
